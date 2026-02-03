@@ -1,1 +1,1 @@
-# Inter-Project
+# Intership-Project
