@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_purchase_order_form_ga" model="ir.ui.view">
+        <field name="name">purchase.order.form.ga</field>
+        <field name="model">purchase.order</field>
+        <field name="inherit_id" ref="purchase.purchase_order_form"/>
+        <field name="arch" type="xml">
+
+            <!-- HEADER ADD -->
+            <xpath expr="//field[@name='partner_id']" position="after">
+
+                <field name="ga_state" readonly="1"/>
+
+                <field name="request_date"/>
+                <field name="requested_by"/>
+                <field name="requester_id"/>
+                <field name="holding_business_id"/>
+
+                <field name="total_purchase_amount" readonly="1"/>
+
+                <field name="remark"/>
+
+                <field name="management_approval_image"
+                       widget="image"
+                       class="oe_avatar"/>
+
+            </xpath>
+
+            <!-- LINE ADD -->
+            <xpath expr="//field[@name='order_line']/tree/field[@name='price_unit']" position="after">
+                <field name="product_uom"/>
+                <field name="line_remark"/>
+            </xpath>
+
+        </field>
+    </record>
+
+</odoo>

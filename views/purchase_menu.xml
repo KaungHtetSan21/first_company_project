@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <!-- ================================
+         MAIN APP (9 DOT)
+    ================================= -->
+    <menuitem
+        id="menu_first_company_root"
+        name="First Company Project"
+        sequence="10"
+        web_icon="first_company_project,static/description/icon.png"/>
+
+    <!-- Purchase -->
+    <menuitem
+        id="menu_first_company_purchase"
+        name="Purchase (GA)"
+        parent="menu_first_company_root"
+        sequence="10"/>
+
+    <!-- Purchase Orders -->
+    <menuitem
+        id="menu_first_company_purchase_orders"
+        name="Purchase Requests"
+        parent="menu_first_company_purchase"
+        action="first_company_project.action_first_company_purchase_orders"
+        sequence="10"/>
+
+
+</odoo>
